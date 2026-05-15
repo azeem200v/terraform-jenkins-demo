@@ -36,7 +36,7 @@ pipeline {
             steps {
                 sh '''
                 ls -l
-                cat jenkins-terraform-output.txt
+                cat demo.txt
                 '''
             }
         }
