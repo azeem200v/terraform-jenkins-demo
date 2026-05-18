@@ -11,5 +11,5 @@ provider "local" {}
 
 resource "local_file" "demo" {
   filename = "demo.txt"
-  content  = "Hello Abdul, this file was created by Terraform from Jenkins."
+  content  = "Hello Azeem, this file was created by Terraform from Jenkins."
 }
